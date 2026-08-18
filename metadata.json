@@ -2,5 +2,5 @@
   "name": "FEED",
   "symbol": "FEED",
   "description": "The official token for FEED.",
-  "image": "YOUR_IMAGE_URL_HERE.png"
+  "image": "https://raw.githubusercontent.com/933-ship-itt/FEED_solana_metadata/refs/heads/main/logo.png"
 }
